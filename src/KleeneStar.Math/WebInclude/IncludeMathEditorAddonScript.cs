@@ -9,7 +9,8 @@ namespace KleeneStar.Math.WebInclude
     /// </summary>
     /// <remarks>
     /// Every page, like the add-ons of the core (<c>IncludeEditorAddonsScript</c>), whose helpers the
-    /// scripts use: the includes of a plugin follow those of the plugins it depends on. The libraries are
+    /// scripts use and the portal embeds: the includes of a plugin follow those of the plugins it refers
+    /// to. The libraries are
     /// not among them, <c>kleenestar.math.library.js</c> loads them on the pages that need them.
     /// </remarks>
     [Asset("/assets/css/kleenestar.math.css")]

@@ -19,6 +19,11 @@
 	    <Private>false</Private>
 	    <ExcludeAssets>runtime;native</ExcludeAssets>
 	  </ProjectReference>
+	  <!-- the customer portal is an application of its own and shows texts too -->
+	  <ProjectReference Include="..\..\..\KleeneStar\KleeneStar.Portal\src\KleeneStar.Portal\KleeneStar.Portal.csproj">
+	    <Private>false</Private>
+	    <ExcludeAssets>runtime;native</ExcludeAssets>
+	  </ProjectReference>
 	  <ProjectReference Include="..\..\..\KleeneStar\KleeneStar.Model\src\KleeneStar.Model\KleeneStar.Model.csproj">
 	    <Private>false</Private>
 	    <ExcludeAssets>runtime;native</ExcludeAssets>

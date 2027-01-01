@@ -1,4 +1,4 @@
-using KleeneStar.Core;
+using KleeneStar.Portal.WebScope;
 using WebExpress.WebApp.WebScope;
 using WebExpress.WebApp.WebSection;
 using WebExpress.WebCore.WebAttribute;
@@ -15,11 +15,13 @@ namespace KleeneStar.Math.WebFragment.Formula
     /// </summary>
     /// <remarks>
     /// On every page, as the core names the addresses of its add-ons
-    /// (<c>EditorAddonMetaFragment</c>): a document is read and edited on all of them.
+    /// (<c>EditorAddonMetaFragment</c>), and on those of the portal: a document is read and edited on all
+    /// of them. Either application serves the files under its own address.
     /// </remarks>
     [Section<SectionContentPrimary>]
     [Scope<IScopeGeneral>]
     [Scope<IScopeAdmin>]
+    [Scope<IScopePortal>]
     [Cache]
     public sealed class MathAddonMetaFragment : FragmentControlPanel
     {
@@ -45,7 +47,7 @@ namespace KleeneStar.Math.WebFragment.Formula
         /// <returns>Always <see langword="null"/>.</returns>
         public override IHtmlNode Render(IRenderControlContext renderContext, IVisualTreeControl visualTree)
         {
-            var folder = CoreHub.ApplicationContext?.Route?.Concat("/kleenestar.math/assets/")?.ToUri()?.ToString();
+            var folder = renderContext?.PageContext?.ApplicationContext?.Route?.Concat("/kleenestar.math/assets/")?.ToUri()?.ToString();
 
             if (!string.IsNullOrEmpty(folder))
             {

@@ -1,4 +1,5 @@
 using KleeneStar.Core;
+using KleeneStar.Portal;
 using WebExpress.WebCore.WebAttribute;
 using WebExpress.WebCore.WebPlugin;
 
@@ -19,11 +20,17 @@ namespace KleeneStar.Math
     /// On paper there is no browser. <c>WebFormula</c> reads the LaTeX, sets it with the fonts of KaTeX and
     /// draws it for the PDF.
     /// </para>
+    /// <para>
+    /// The plugin names the application of the core and that of the customer portal: pages, files and
+    /// fragments belong to one application, and a text is shown in both. It does not depend on the portal,
+    /// so the formulas of KleeneStar stay when the portal is not active.
+    /// </para>
     /// </remarks>
     [Name("kleenestar.math:plugin.name")]
     [Description("kleenestar.math:plugin.description")]
     [Icon("/assets/img/kleenestar.math.svg")]
     [Application<KleeneStarApplication>()]
+    [Application<KleeneStarPortalApplication>()]
     [Dependency("webexpress.webapp")]
     [Dependency("kleenestar.core")]
     public sealed class KleeneStarPlugin : IPlugin

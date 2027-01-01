@@ -11,6 +11,7 @@
 - **Matrices by picking their size** - brackets, rows and columns are changed with a click while the caret is in the matrix.
 - **LaTeX for those who know it** - in a tab of its own, in step with the formula and with a preview. In the text `$x^2$` becomes a formula as soon as it is typed, and a formula copied as LaTeX is pasted as one.
 - **On paper as well** - the PDF shows the formulas, drawn without a browser or another program. Formulas in the text are written as text there and need a current WebExpress.WebUI, see the limits in the concept.
+- **In the customer portal too** - descriptions and comments of requests show formulas, and a customer can write them.
 - **Works without the internet** - everything is part of the package. Nothing is loaded from another host.
 
 ## Installing

@@ -4,7 +4,7 @@
 
 **KleeneStar.Math** (plugin id `kleenestar.math`) adds two editor add-ons to the texts of KleeneStar: *Formula* (`ks-math`), a block with a line of its own, and *Formula in the text* (`ks-math-inline`).
 
-The plugin is optional. The KleeneStar host does not reference it, and neither the solution, the container image nor the install scripts of KleeneStar know it; it is installed as the package `KleeneStar.Math.spec` describes. It depends on the core only and changes nothing in it.
+The plugin is optional. The KleeneStar host does not reference it, and neither the solution, the container image nor the install scripts of KleeneStar know it; it is installed as the package `KleeneStar.Math.spec` describes. It depends on the core only and changes nothing in it. It serves the customer portal too, if that is active.
 
 ## A formula is its LaTeX
 
@@ -98,5 +98,5 @@ The script refuses another version than it was written for and a license other t
 - Chemical formulas (`\ce`) and commands of LaTeX packages KaTeX does not know are not supported.
 - **A formula in the text needs a WebExpress.WebUI whose `EditorState` hands add-ons within a line to the PDF plugins.** An older build hands over blocks only, and the PDF leaves the formula out without a notice.
 - In the PDF it is text, see above. Signs the fonts of the PDF lack are written by their name, such as *alpha*.
-- The portal, mails and plain text draw no add-ons of plugins, so they do not show a formula, and the search does not find one.
-- Without the plugin - removed or not active - a text keeps its formulas, and the core shows their LaTeX in their place, on the page, in the editor and in the PDF (`kleenestar.editoraddons.md`, *Without its plugin*). They cannot be edited then. An older core shows nothing.
+- Mails and plain text, such as the cards and lists of KleeneStar and its portal, show no formula, and the search does not find one.
+- Without the plugin - removed or not active - a text keeps its formulas, and the core shows their LaTeX in their place, on the page, in the editor, in the portal and in the PDF (`kleenestar.editoraddons.md`, *Without its plugin*). They cannot be edited then. An older core shows nothing.
