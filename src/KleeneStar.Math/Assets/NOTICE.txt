@@ -1,0 +1,32 @@
+Licenses of the formula libraries
+=================================
+
+KleeneStar.Math brings two libraries and their fonts along. They are assembled by tools/math/build.mjs from
+the published packages and delivered unchanged, but for the style sheet of KaTeX, which names the WOFF2 fonts
+only. KleeneStar is not affiliated with their authors.
+
+
+KaTeX 0.19.8 - shows a formula
+------------------------------
+Copyright (c) 2013-2020 Khan Academy and other contributors
+https://github.com/KaTeX/KaTeX
+
+MIT License; the text is in katex/LICENSE.txt. Files: Assets/katex/katex.min.js, Assets/katex/katex.min.css.
+Fonts/symbols.txt and Fonts/metrics.txt are read from its sources.
+
+
+MathLive 0.112.1 - writes a formula
+-----------------------------------
+Copyright (c) 2017 - present Arno Gourdol. All rights reserved.
+https://github.com/arnog/mathlive
+
+MIT License; the text is in mathlive/LICENSE.txt. File: Assets/mathlive/mathlive.min.js.
+
+
+The fonts of KaTeX
+------------------
+Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)
+Copyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>)
+
+SIL Open Font License, Version 1.1; the text is in katex/OFL.txt. Files: Assets/katex/fonts, which the browser
+loads, and Fonts, from which the PDF is drawn.

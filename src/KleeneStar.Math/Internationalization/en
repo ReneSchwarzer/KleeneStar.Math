@@ -1,0 +1,5 @@
+# KleeneStar.Math - english
+
+# plugin
+plugin.name=Formulas
+plugin.description=Mathematical formulas and matrices in the texts of KleeneStar: written as they look, kept as LaTeX, without a connection to the internet.

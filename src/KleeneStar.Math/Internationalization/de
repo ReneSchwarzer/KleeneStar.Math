@@ -1,0 +1,5 @@
+# KleeneStar.Math - deutsch
+
+# Plugin
+plugin.name=Formeln
+plugin.description=Mathematische Formeln und Matrizen in den Texten von KleeneStar: sichtbar schreiben, in LaTeX speichern, ohne Verbindung zum Internet.

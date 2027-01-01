@@ -1,0 +1,559 @@
+math main rel 2261 \equiv ≡
+math main rel 227a \prec ≺
+math main rel 227b \succ ≻
+math main rel 223c \sim ∼
+math main rel 22a5 \perp
+math main rel 2aaf \preceq ⪯
+math main rel 2ab0 \succeq ⪰
+math main rel 2243 \simeq ≃
+math main rel 2223 \mid ∣
+math main rel 226a \ll ≪
+math main rel 226b \gg ≫
+math main rel 224d \asymp ≍
+math main rel 2225 \parallel
+math main rel 22c8 \bowtie ⋈ \Join
+math main rel 2323 \smile ⌣
+math main rel 2291 \sqsubseteq ⊑
+math main rel 2292 \sqsupseteq ⊒
+math main rel 2250 \doteq ≐
+math main rel 2322 \frown ⌢
+math main rel 220b \ni ∋ \owns
+math main rel 221d \propto ∝
+math main rel 22a2 \vdash ⊢
+math main rel 22a3 \dashv ⊣
+math main punct 2e \ldotp
+math main punct 22c5 \cdotp ·
+text main textord 22c5 ·
+math main textord 23 \#
+text main textord 23 \#
+math main textord 26 \&
+text main textord 26 \&
+math main textord 2135 \aleph ℵ
+math main textord 2200 \forall ∀
+math main textord 210f \hbar ℏ
+math main textord 2203 \exists ∃
+math main textord 2207 \nabla ∇
+math main textord 266d \flat ♭
+math main textord 2113 \ell ℓ
+math main textord 266e \natural ♮
+math main textord 2663 \clubsuit ♣
+math main textord 2118 \wp ℘
+math main textord 266f \sharp ♯
+math main textord 2662 \diamondsuit ♢
+math main textord 211c \Re ℜ
+math main textord 2661 \heartsuit ♡
+math main textord 2111 \Im ℑ
+math main textord 2660 \spadesuit ♠
+math main textord a7 \S §
+text main textord a7 \S
+math main textord b6 \P ¶
+text main textord b6 \P
+math main textord 2020 \dag
+text main textord 2020 \dag \textdagger
+math main textord 2021 \ddag
+text main textord 2021 \ddag \textdaggerdbl
+math main close 23b1 \rmoustache ⎱
+math main open 23b0 \lmoustache ⎰
+math main close 27ef \rgroup ⟯
+math main open 27ee \lgroup ⟮
+math main bin 2213 \mp ∓
+math main bin 2296 \ominus ⊖
+math main bin 228e \uplus ⊎
+math main bin 2293 \sqcap ⊓
+math main bin 2217 \ast * ∗
+math main bin 2294 \sqcup ⊔
+math main bin 25ef \bigcirc ◯
+math main bin 2219 \bullet ∙
+math main bin 2021 \ddagger
+math main bin 2240 \wr ≀
+math main bin 2a3f \amalg
+math main bin 26 \And
+math main rel 27f5 \longleftarrow ⟵
+math main rel 21d0 \Leftarrow ⇐
+math main rel 27f8 \Longleftarrow ⟸
+math main rel 27f6 \longrightarrow ⟶
+math main rel 21d2 \Rightarrow ⇒
+math main rel 27f9 \Longrightarrow ⟹
+math main rel 2194 \leftrightarrow ↔
+math main rel 27f7 \longleftrightarrow ⟷
+math main rel 21d4 \Leftrightarrow ⇔
+math main rel 27fa \Longleftrightarrow ⟺
+math main rel 21a6 \mapsto ↦
+math main rel 27fc \longmapsto ⟼
+math main rel 2197 \nearrow ↗
+math main rel 21a9 \hookleftarrow ↩
+math main rel 21aa \hookrightarrow ↪
+math main rel 2198 \searrow ↘
+math main rel 21bc \leftharpoonup ↼
+math main rel 21c0 \rightharpoonup ⇀
+math main rel 2199 \swarrow ↙
+math main rel 21bd \leftharpoondown ↽
+math main rel 21c1 \rightharpoondown ⇁
+math main rel 2196 \nwarrow ↖
+math main rel 21cc \rightleftharpoons ⇌
+math ams rel 226e \nless ≮
+math ams rel e010 \@nleqslant
+math ams rel e011 \@nleqq
+math ams rel 2a87 \lneq ⪇
+math ams rel 2268 \lneqq ≨
+math ams rel e00c \@lvertneqq
+math ams rel 22e6 \lnsim ⋦
+math ams rel 2a89 \lnapprox ⪉
+math ams rel 2280 \nprec ⊀
+math ams rel 22e0 \npreceq ⋠
+math ams rel 22e8 \precnsim ⋨
+math ams rel 2ab9 \precnapprox ⪹
+math ams rel 2241 \nsim ≁
+math ams rel e006 \@nshortmid
+math ams rel 2224 \nmid ∤
+math ams rel 22ac \nvdash ⊬
+math ams rel 22ad \nvDash ⊭
+math ams rel 22ea \ntriangleleft
+math ams rel 22ec \ntrianglelefteq ⋬
+math ams rel 228a \subsetneq ⊊
+math ams rel e01a \@varsubsetneq
+math ams rel 2acb \subsetneqq ⫋
+math ams rel e017 \@varsubsetneqq
+math ams rel 226f \ngtr ≯
+math ams rel e00f \@ngeqslant
+math ams rel e00e \@ngeqq
+math ams rel 2a88 \gneq ⪈
+math ams rel 2269 \gneqq ≩
+math ams rel e00d \@gvertneqq
+math ams rel 22e7 \gnsim ⋧
+math ams rel 2a8a \gnapprox ⪊
+math ams rel 2281 \nsucc ⊁
+math ams rel 22e1 \nsucceq ⋡
+math ams rel 22e9 \succnsim ⋩
+math ams rel 2aba \succnapprox ⪺
+math ams rel 2246 \ncong ≆
+math ams rel e007 \@nshortparallel
+math ams rel 2226 \nparallel ∦
+math ams rel 22af \nVDash ⊯
+math ams rel 22eb \ntriangleright
+math ams rel 22ed \ntrianglerighteq ⋭
+math ams rel e018 \@nsupseteqq
+math ams rel 228b \supsetneq ⊋
+math ams rel e01b \@varsupsetneq
+math ams rel 2acc \supsetneqq ⫌
+math ams rel e019 \@varsupsetneqq
+math ams rel 22ae \nVdash ⊮
+math ams rel 2ab5 \precneqq ⪵
+math ams rel 2ab6 \succneqq ⪶
+math ams rel e016 \@nsubseteqq
+math ams bin 22b4 \unlhd
+math ams bin 22b5 \unrhd
+math ams rel 219a \nleftarrow ↚
+math ams rel 219b \nrightarrow ↛
+math ams rel 21cd \nLeftarrow ⇍
+math ams rel 21cf \nRightarrow ⇏
+math ams rel 21ae \nleftrightarrow ↮
+math ams rel 21ce \nLeftrightarrow ⇎
+math ams rel 25b3 \vartriangle
+math ams textord 210f \hslash
+math ams textord 25bd \triangledown
+math ams textord 25ca \lozenge \Diamond
+math ams textord 24c8 \circledS
+math ams textord ae \circledR
+text ams textord ae \circledR
+math ams textord 2221 \measuredangle ∡
+math ams textord 2204 \nexists
+math ams textord 2127 \mho
+math ams textord 2132 \Finv Ⅎ
+math ams textord 2141 \Game ⅁
+math ams textord 2035 \backprime
+math ams textord 25b2 \blacktriangle
+math ams textord 25bc \blacktriangledown
+math ams textord 25a0 \blacksquare
+math ams textord 29eb \blacklozenge
+math ams textord 2605 \bigstar
+math ams textord 2222 \sphericalangle ∢
+math ams textord 2201 \complement ∁
+math ams textord f0 \eth ð
+text main textord f0 ð
+math ams textord 2571 \diagup
+math ams textord 2572 \diagdown
+math ams textord 25a1 \square \Box
+math ams textord a5 \yen ¥
+text ams textord a5 \yen ¥
+math ams textord 2713 \checkmark ✓
+text ams textord 2713 \checkmark
+math ams textord 2136 \beth ℶ
+math ams textord 2138 \daleth ℸ
+math ams textord 2137 \gimel ℷ
+math ams textord 3dd \digamma ϝ
+math ams textord 3f0 \varkappa
+math ams open 250c \@ulcorner ┌
+math ams close 2510 \@urcorner ┐
+math ams open 2514 \@llcorner └
+math ams close 2518 \@lrcorner ┘
+math ams rel 2266 \leqq ≦
+math ams rel 2a7d \leqslant ⩽
+math ams rel 2a95 \eqslantless ⪕
+math ams rel 2272 \lesssim ≲
+math ams rel 2a85 \lessapprox ⪅
+math ams rel 224a \approxeq ≊
+math ams bin 22d6 \lessdot
+math ams rel 22d8 \lll ⋘ \llless
+math ams rel 2276 \lessgtr ≶
+math ams rel 22da \lesseqgtr ⋚
+math ams rel 2a8b \lesseqqgtr ⪋
+math ams rel 2251 \doteqdot \Doteq ≑
+math ams rel 2253 \risingdotseq ≓
+math ams rel 2252 \fallingdotseq ≒
+math ams rel 223d \backsim ∽
+math ams rel 22cd \backsimeq ⋍
+math ams rel 2ac5 \subseteqq ⫅
+math ams rel 22d0 \Subset ⋐
+math ams rel 228f \sqsubset ⊏
+math ams rel 227c \preccurlyeq ≼
+math ams rel 22de \curlyeqprec ⋞
+math ams rel 227e \precsim ≾
+math ams rel 2ab7 \precapprox ⪷
+math ams rel 22b2 \vartriangleleft
+math ams rel 22b4 \trianglelefteq
+math ams rel 22a8 \vDash ⊨
+math ams rel 22aa \Vvdash ⊪
+math ams rel 2323 \smallsmile
+math ams rel 2322 \smallfrown
+math ams rel 224f \bumpeq ≏
+math ams rel 224e \Bumpeq ≎
+math ams rel 2267 \geqq ≧
+math ams rel 2a7e \geqslant ⩾
+math ams rel 2a96 \eqslantgtr ⪖
+math ams rel 2273 \gtrsim ≳
+math ams rel 2a86 \gtrapprox ⪆
+math ams bin 22d7 \gtrdot
+math ams rel 22d9 \ggg ⋙ \gggtr
+math ams rel 2277 \gtrless ≷
+math ams rel 22db \gtreqless ⋛
+math ams rel 2a8c \gtreqqless ⪌
+math ams rel 2256 \eqcirc ≖
+math ams rel 2257 \circeq ≗
+math ams rel 225c \triangleq ≜
+math ams rel 223c \thicksim
+math ams rel 2248 \thickapprox
+math ams rel 2ac6 \supseteqq ⫆
+math ams rel 22d1 \Supset ⋑
+math ams rel 2290 \sqsupset ⊐
+math ams rel 227d \succcurlyeq ≽
+math ams rel 22df \curlyeqsucc ⋟
+math ams rel 227f \succsim ≿
+math ams rel 2ab8 \succapprox ⪸
+math ams rel 22b3 \vartriangleright
+math ams rel 22b5 \trianglerighteq
+math ams rel 22a9 \Vdash ⊩
+math ams rel 2223 \shortmid
+math ams rel 2225 \shortparallel
+math ams rel 226c \between ≬
+math ams rel 22d4 \pitchfork ⋔
+math ams rel 221d \varpropto
+math ams rel 25c0 \blacktriangleleft
+math ams rel 2234 \therefore ∴
+math ams rel 220d \backepsilon
+math ams rel 25b6 \blacktriangleright
+math ams rel 2235 \because ∵
+math ams bin 22b2 \lhd
+math ams bin 22b3 \rhd
+math ams rel 2242 \eqsim ≂
+math ams bin 2214 \dotplus ∔
+math ams bin 2216 \smallsetminus
+math ams bin 22d2 \Cap ⋒ \doublecap
+math ams bin 22d3 \Cup ⋓ \doublecup
+math ams bin 2a5e \doublebarwedge ⩞
+math ams bin 229f \boxminus ⊟
+math ams bin 229e \boxplus ⊞
+math ams bin 22c7 \divideontimes ⋇
+math ams bin 22c9 \ltimes ⋉
+math ams bin 22ca \rtimes ⋊
+math ams bin 22cb \leftthreetimes ⋋
+math ams bin 22cc \rightthreetimes ⋌
+math ams bin 22cf \curlywedge ⋏
+math ams bin 22ce \curlyvee ⋎
+math ams bin 229d \circleddash ⊝
+math ams bin 229b \circledast ⊛
+math ams bin 22c5 \centerdot
+math ams bin 22ba \intercal ⊺
+math ams bin 22a0 \boxtimes ⊠
+math ams rel 21e2 \dashrightarrow ⇢
+math ams rel 21e0 \dashleftarrow ⇠
+math ams rel 21c7 \leftleftarrows ⇇
+math ams rel 21c6 \leftrightarrows ⇆
+math ams rel 21da \Lleftarrow ⇚
+math ams rel 219e \twoheadleftarrow ↞
+math ams rel 21a2 \leftarrowtail ↢
+math ams rel 21ab \looparrowleft ↫
+math ams rel 21cb \leftrightharpoons ⇋
+math ams rel 21b6 \curvearrowleft ↶
+math ams rel 21ba \circlearrowleft ↺
+math ams rel 21b0 \Lsh ↰
+math ams rel 21c8 \upuparrows ⇈
+math ams rel 21bf \upharpoonleft ↿
+math ams rel 21c3 \downharpoonleft ⇃
+math main rel 22b6 \origof ⊶
+math main rel 22b7 \imageof ⊷
+math ams rel 22b8 \multimap ⊸
+math ams rel 21ad \leftrightsquigarrow ↭
+math ams rel 21c9 \rightrightarrows ⇉
+math ams rel 21c4 \rightleftarrows ⇄
+math ams rel 21a0 \twoheadrightarrow ↠
+math ams rel 21a3 \rightarrowtail ↣
+math ams rel 21ac \looparrowright ↬
+math ams rel 21b7 \curvearrowright ↷
+math ams rel 21bb \circlearrowright ↻
+math ams rel 21b1 \Rsh ↱
+math ams rel 21ca \downdownarrows ⇊
+math ams rel 21be \upharpoonright ↾ \restriction
+math ams rel 21c2 \downharpoonright ⇂
+math ams rel 21dd \rightsquigarrow ⇝ \leadsto
+math ams rel 21db \Rrightarrow ⇛
+math main textord 2018 `
+math main textord 24 \$
+text main textord 24 \$ \textdollar
+math main textord 25 \%
+text main textord 25 \%
+math main textord 5f \_
+text main textord 5f \_ \textunderscore
+math main textord 2220 \angle ∠
+math main textord 221e \infty ∞
+math main textord 2032 \prime
+math main textord 25b3 \triangle
+math main textord 393 \Gamma Γ
+math main textord 394 \Delta Δ
+math main textord 398 \Theta Θ
+math main textord 39b \Lambda Λ
+math main textord 39e \Xi Ξ
+math main textord 3a0 \Pi Π
+math main textord 3a3 \Sigma Σ
+math main textord 3a5 \Upsilon Υ
+math main textord 3a6 \Phi Φ
+math main textord 3a8 \Psi Ψ
+math main textord 3a9 \Omega Ω
+math main textord 41 Α
+math main textord 42 Β
+math main textord 45 Ε
+math main textord 5a Ζ
+math main textord 48 Η
+math main textord 49 Ι
+math main textord 4b Κ
+math main textord 4d Μ
+math main textord 4e Ν
+math main textord 4f Ο
+math main textord 50 Ρ
+math main textord 54 Τ
+math main textord 58 Χ
+math main textord ac \neg ¬ \lnot
+math main textord 22a4 \top
+math main textord 22a5 \bot
+math main textord 2205 \emptyset
+math ams textord 2205 \varnothing
+math main mathord 3b1 \alpha α
+math main mathord 3b2 \beta β
+math main mathord 3b3 \gamma γ
+math main mathord 3b4 \delta δ
+math main mathord 3f5 \epsilon ϵ
+math main mathord 3b6 \zeta ζ
+math main mathord 3b7 \eta η
+math main mathord 3b8 \theta θ
+math main mathord 3b9 \iota ι
+math main mathord 3ba \kappa κ
+math main mathord 3bb \lambda λ
+math main mathord 3bc \mu μ
+math main mathord 3bd \nu ν
+math main mathord 3be \xi ξ
+math main mathord 3bf \omicron ο
+math main mathord 3c0 \pi π
+math main mathord 3c1 \rho ρ
+math main mathord 3c3 \sigma σ
+math main mathord 3c4 \tau τ
+math main mathord 3c5 \upsilon υ
+math main mathord 3d5 \phi ϕ
+math main mathord 3c7 \chi χ
+math main mathord 3c8 \psi ψ
+math main mathord 3c9 \omega ω
+math main mathord 3b5 \varepsilon ε
+math main mathord 3d1 \vartheta ϑ
+math main mathord 3d6 \varpi ϖ
+math main mathord 3f1 \varrho ϱ
+math main mathord 3c2 \varsigma ς
+math main mathord 3c6 \varphi φ
+math main bin 2b +
+math main bin 2212 - −
+math main bin 22c5 \cdot ⋅
+math main bin 2218 \circ ∘
+math main bin f7 \div ÷
+math main bin b1 \pm ±
+math main bin d7 \times ×
+math main bin 2229 \cap ∩
+math main bin 222a \cup ∪
+math main bin 2216 \setminus ∖
+math main bin 2227 \land \wedge ∧
+math main bin 2228 \lor \vee ∨
+math main textord 221a \surd
+math main open 27e8 \langle ⟨
+math main open 2223 \lvert
+math main open 2225 \lVert
+math main close 3f ?
+math main close 21 !
+math main close 27e9 \rangle ⟩
+math main close 2223 \rvert
+math main close 2225 \rVert
+math main rel 3d =
+math main rel 3a :
+math main rel 2248 \approx ≈
+math main rel 2245 \cong ≅
+math main rel 2265 \ge \geq ≥
+math main rel 2190 \gets \leftarrow ←
+math main rel 3e \gt >
+math main rel 2208 \in ∈
+math main rel e020 \@not
+math main rel 2282 \subset ⊂
+math main rel 2283 \supset ⊃
+math main rel 2286 \subseteq ⊆
+math main rel 2287 \supseteq ⊇
+math ams rel 2288 \nsubseteq ⊈
+math ams rel 2289 \nsupseteq ⊉
+math main rel 22a8 \models
+math main rel 2264 \le \leq ≤
+math main rel 3c \lt <
+math main rel 2192 \rightarrow → \to
+math ams rel 2271 \ngeq ≱
+math ams rel 2270 \nleq ≰
+math main spacing a0 \  \space \nobreakspace
+text main spacing a0 \    \space \nobreakspace
+math main punct 2c ,
+math main punct 3b ;
+math ams bin 22bc \barwedge ⊼
+math ams bin 22bb \veebar ⊻
+math main bin 2299 \odot ⊙
+math main bin 2295 \oplus ⊕
+math main bin 2297 \otimes ⊗
+math main textord 2202 \partial ∂
+math main bin 2298 \oslash ⊘
+math ams bin 229a \circledcirc ⊚
+math ams bin 22a1 \boxdot ⊡
+math main bin 25b3 \bigtriangleup
+math main bin 25bd \bigtriangledown
+math main bin 2020 \dagger
+math main bin 22c4 \diamond
+math main bin 22c6 \star
+math main bin 25c3 \triangleleft
+math main bin 25b9 \triangleright
+math main open 7b \{ \lbrace
+text main textord 7b \{ \textbraceleft
+math main close 7d \} \rbrace
+text main textord 7d \} \textbraceright
+math main open 5b \lbrack [
+text main textord 5b \lbrack [
+math main close 5d \rbrack ]
+text main textord 5d \rbrack ]
+math main open 28 \lparen (
+math main close 29 \rparen )
+text main textord 3c \textless <
+text main textord 3e \textgreater >
+math main open 230a \lfloor ⌊
+math main close 230b \rfloor ⌋
+math main open 2308 \lceil ⌈
+math main close 2309 \rceil ⌉
+math main textord 5c \backslash
+math main textord 2223 | \vert
+text main textord 7c \textbar |
+math main textord 2225 \| \Vert
+text main textord 2225 \textbardbl
+text main textord 7e \textasciitilde
+text main textord 5c \textbackslash
+text main textord 5e \textasciicircum
+math main rel 2191 \uparrow ↑
+math main rel 21d1 \Uparrow ⇑
+math main rel 2193 \downarrow ↓
+math main rel 21d3 \Downarrow ⇓
+math main rel 2195 \updownarrow ↕
+math main rel 21d5 \Updownarrow ⇕
+math main op 2210 \coprod
+math main op 22c1 \bigvee
+math main op 22c0 \bigwedge
+math main op 2a04 \biguplus
+math main op 22c2 \bigcap
+math main op 22c3 \bigcup
+math main op 222b \int \intop \smallint
+math main op 222c \iint
+math main op 222d \iiint
+math main op 220f \prod
+math main op 2211 \sum
+math main op 2a02 \bigotimes
+math main op 2a01 \bigoplus
+math main op 2a00 \bigodot
+math main op 222e \oint
+math main op 222f \oiint
+math main op 2230 \oiiint
+math main op 2a06 \bigsqcup
+text main inner 2026 \textellipsis \ldots …
+math main inner 2026 \mathellipsis \ldots …
+math main inner 22ef \@cdots ⋯
+math main inner 22f1 \ddots ⋱
+math main textord 22ee \varvdots
+text main textord 22ee \varvdots
+math main accent 2ca \acute
+math main accent 2cb \grave
+math main accent a8 \ddot
+math main accent 7e \tilde
+math main accent 2c9 \bar
+math main accent 2d8 \breve
+math main accent 2c7 \check
+math main accent 5e \hat
+math main accent 20d7 \vec
+math main accent 2d9 \dot
+math main accent 2da \mathring
+math main mathord e131 \@imath
+math main mathord e237 \@jmath
+math main textord 131 ı
+math main textord 237 ȷ
+text main textord 131 \i ı
+text main textord 237 \j ȷ
+text main textord df \ss ß
+text main textord e6 \ae æ
+text main textord 153 \oe œ
+text main textord f8 \o ø
+text main textord c6 \AE Æ
+text main textord 152 \OE Œ
+text main textord d8 \O Ø
+text main accent 2ca \'
+text main accent 2cb \`
+text main accent 2c6 \^
+text main accent 2dc \~
+text main accent 2c9 \=
+text main accent 2d8 \u
+text main accent 2d9 \.
+text main accent b8 \c
+text main accent 2da \r
+text main accent 2c7 \v
+text main accent 2dd \H
+text main accent 25ef \textcircled
+text main textord 2013 -- – \textendash
+text main textord 2014 --- — \textemdash
+text main textord 2018 ` ‘ \textquoteleft
+text main textord 2019 ' ’ \textquoteright
+text main textord 201c `` “ \textquotedblleft
+text main textord 201d '' ” \textquotedblright
+math main textord b0 \degree °
+text main textord b0 \degree \textdegree °
+math main textord a3 \pounds \mathsterling £
+text main textord a3 \pounds \textsterling £
+math ams textord 2720 \maltese
+text ams textord 2720 \maltese
+math ams textord 43 ℂ
+text ams textord 43 ℂ
+math ams textord 48 ℍ
+text ams textord 48 ℍ
+math ams textord 4e ℕ
+text ams textord 4e ℕ
+math ams textord 50 ℙ
+text ams textord 50 ℙ
+math ams textord 51 ℚ
+text ams textord 51 ℚ
+math ams textord 52 ℝ
+text ams textord 52 ℝ
+math ams textord 5a ℤ
+text ams textord 5a ℤ
+math main mathord 68 ℎ
+text main mathord 68 ℎ

@@ -1,0 +1,6 @@
+# the libraries are delivered as they were built, and their licenses are compared with them
+src/KleeneStar.Math/Assets/katex/** -text linguist-vendored
+src/KleeneStar.Math/Assets/mathlive/** -text linguist-vendored
+src/KleeneStar.Math/Fonts/** -text linguist-vendored
+licenses/*.lic -text
+tools/math/OFL.txt -text
